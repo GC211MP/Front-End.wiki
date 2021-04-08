@@ -1,0 +1,14 @@
+2021/03/15 : 주제 회의
+
+2021/03/17 : 2차 주제 회의
+
+2021/03/21: Proposal 준비, 기획
+
+2021/03/29: 기획 구체화, 세부적 역할 분담
+***
+
+# Front End coding Start
+2021/04/01: Add empty layout, activities
+
+2021/04/08: Add some views on main, home, running
+ - Write tutorial, stage 1 stories
