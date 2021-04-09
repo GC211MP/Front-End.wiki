@@ -1,3 +1,4 @@
+# Before actual programming
 2021/03/15 : 주제 회의
 
 2021/03/17 : 2차 주제 회의
@@ -12,3 +13,5 @@
 
 2021/04/08: Add some views on main, home, running
  - Write tutorial, stage 1 stories
+
+2021/04/09: TTS test (google default TTS)
