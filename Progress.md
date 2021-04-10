@@ -15,3 +15,6 @@
  - Write tutorial, stage 1 stories
 
 2021/04/09: TTS test (google default TTS)
+ - TTS voice can be changed in setting on actual device
+
+2021/04/10: Effect can be followed by time change
