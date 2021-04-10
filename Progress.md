@@ -18,3 +18,7 @@
  - TTS voice can be changed in setting on actual device
 
 2021/04/10: Effect can be followed by time change
+ - https://stackoverflow.com/questions/54345891/play-a-wav-file-and-then-android-text-to-speech-in-a-loop
+   MediaPlayer must be come after TTS -> Have to check TTS is over
+
+2021/04/10: Made raw folder, to hold media
