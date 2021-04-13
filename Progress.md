@@ -14,11 +14,15 @@
 2021/04/08: Add some views on main, home, running
  - Write tutorial, stage 1 stories
 
-2021/04/09: TTS test (google default TTS)
- - TTS voice can be changed in setting on actual device
+2021/04/09: tts test (google default tts)
+ - tts voice can be changed in setting on actual device
 
 2021/04/10: Effect can be followed by time change
  - https://stackoverflow.com/questions/54345891/play-a-wav-file-and-then-android-text-to-speech-in-a-loop
-   MediaPlayer must be come after TTS -> Have to check TTS is over
+   MediaPlayer must be come after tts -> Have to check tts is over
 
-2021/04/10: Made raw folder, to hold media
+2021/04/11: Made raw folder, to hold media
+
+2021/04/13: Add tts listener(UtteranceProgressListener)
+ - UtterenceID is for each string of tts
+ - https://blog.daum.net/andro_java/198
