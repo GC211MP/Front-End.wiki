@@ -26,3 +26,14 @@
 2021/04/13: Add tts listener(UtteranceProgressListener)
  - UtterenceID is for each string of tts
  - https://blog.daum.net/andro_java/198
+
+
+
+***
+### TO DO LIST
+- 음원 파일 압축 (용량 줄이기 위함, 음원 전부 다운로드 후 한번에 처리할 예정)
+- 폰트 적용
+- 튜토리얼에서만 지도 지우기
+- color 적용
+- story 작성
+- leaderboard 디자인
