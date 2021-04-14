@@ -27,7 +27,7 @@
  - UtterenceID is for each string of tts
  - https://blog.daum.net/andro_java/198
 
-2021/04/13: Theme의 color 변경, Remove title bar(not full screen), 하단 메뉴바의 버튼 (요원정보, 홈, 커뮤니티) Onclick에 intent activity cnrk
+2021/04/13: Theme의 color 변경, Remove title bar(not full screen), 하단 메뉴바의 버튼 (요원정보, 홈, 커뮤니티) Onclick에 intent activity 추가
 
 
 
