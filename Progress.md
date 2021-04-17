@@ -29,13 +29,13 @@
 
 2021/04/13: Theme의 color 변경, Remove title bar(not full screen), 하단 메뉴바의 버튼 (요원정보, 홈, 커뮤니티) Onclick에 intent activity 추가
 
-
+2021/04/17: Add font generator code
 
 
 ***
 ### TO DO LIST
 - 음원 파일 압축 (용량 줄이기 위함, 음원 전부 다운로드 후 한번에 처리할 예정)
-- 폰트 적용 (text -> string.xml파일로 옮기기)
+- 폰트 적용 (2021 04 17)
 - 튜토리얼에서만 지도 지우기
 - story 작성 (2/5)
 - story 적용 (0/5)
