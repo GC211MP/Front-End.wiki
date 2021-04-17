@@ -42,4 +42,4 @@
 - bgm 적용 (0/5)
 - leaderboard 디자인
 - 화면 중앙 정렬 해주기
-- menubar 눌렀을때 acitivity 중첩 없애기
+- menubar 눌렀을때 acitivity 중첩 없애기 (1. fragment를 쓴다, 2. activity interaction 머시기를 찾아놓는다)
