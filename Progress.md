@@ -31,6 +31,10 @@
 
 2021/04/17: Add font generator code
 
+2021/04/24: TTS play 자동화
+
+2021/04/27: Made ranking view
+
 
 ***
 ### TO DO LIST
