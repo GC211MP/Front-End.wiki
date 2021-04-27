@@ -30,9 +30,8 @@
 2021/04/13: Theme의 color 변경, Remove title bar(not full screen), 하단 메뉴바의 버튼 (요원정보, 홈, 커뮤니티) Onclick에 intent activity 추가
 
 2021/04/17: Add font generator code
-
 2021/04/24: TTS play 자동화
-
+2021/04/27: Input all stage scripts in stringXML
 2021/04/27: Made ranking view
 
 
