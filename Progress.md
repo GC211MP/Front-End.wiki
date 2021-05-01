@@ -37,11 +37,10 @@
 
 ***
 ### TO DO LIST
-- 음원 파일 압축 (용량 줄이기 위함, 음원 전부 다운로드 후 한번에 처리할 예정)
-- 튜토리얼에서만 지도 지우기
-- story 작성 (2/5)
-- story 적용 (2/5)
-- bgm 적용 (0/5)
-- leaderboard 디자인
-- 화면 중앙 정렬 해주기
 - menubar 눌렀을때 acitivity 중첩 없애기 (1. fragment를 쓴다, 2. activity interaction 머시기를 찾아놓는다)
+- bgm 적용 (0/5)
+- TTS toast 안내 후 세팅하라고 intent 쓰기
+
+- 음원 파일 압축 (용량 줄이기 위함, 음원 전부 다운로드 후 한번에 처리할 예정)
+- story 적용 (0/5)
+- 화면 중앙 정렬 해주기
