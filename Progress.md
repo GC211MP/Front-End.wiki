@@ -31,7 +31,7 @@
 
 2021/04/17: Add font generator code
 
-2021/04/24: TTS play 자동화.. 실패한걸로 판명
+2021/04/24: TTS play 자동화.. 실패한 걸로 판명..
 
 2021/04/27: Input all stage scripts in stringXML
 
@@ -39,7 +39,7 @@
 
 2021/05/01: ADD some bgm 후보
 
-2021/05/01: 
+2021/05/01: Add TTS(Korean) download 권유
 
 
 ***
