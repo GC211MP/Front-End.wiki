@@ -31,7 +31,7 @@
 
 2021/04/17: Add font generator code
 
-2021/04/24: TTS play 자동화.. 실패한 걸로 판명..
+2021/04/24: TTS play 자동화
 
 2021/04/27: Input all stage scripts in stringXML
 
@@ -43,10 +43,4 @@
 
 2021/05/05: menubar 눌렀을때 acitivity 중첩 없애기 (1. fragment를 쓴다, 2. activity interaction)
 
-***
-### TO DO LIST
-
-- bgm 적용 (0/5)
-
-- 음원 파일 압축 (용량 줄이기 위함, 음원 전부 다운로드 후 한번에 처리할 예정)
-- story 적용 (0/5)
+2021/05/12: bgm 적용
